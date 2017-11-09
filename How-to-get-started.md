@@ -10,3 +10,6 @@ TODO
 
 ### Learn to use git
 TODO
+
+### Setting up your workstation
+TODO

@@ -1,5 +1,7 @@
 TODO
 
+[[images/windows_search_git.jpg]]
+
 [[images/git_gui.jpg]]
 
 [[images/git_gui_clone.jpg]]

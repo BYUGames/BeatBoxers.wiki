@@ -10,8 +10,6 @@ TODO
 
 [[images/git_gui_stage_untracked.jpg]]
 
-[[images/git_gui_post_stage.jpg]]
-
 [[images/git_gui_ready_to_commit.jpg]]
 
 [[images/git_gui_commit.jpg]]

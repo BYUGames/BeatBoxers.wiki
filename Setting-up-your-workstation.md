@@ -9,3 +9,5 @@ TODO
 [[images/git_gui_cloning.jpg]]
 
 [[images/git_gui_connected.jpg]]
+
+[[images/git_gui_post_clone.jpg]]
